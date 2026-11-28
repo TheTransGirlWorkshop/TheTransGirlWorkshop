@@ -6,7 +6,7 @@
 
 **Building useful, weird and creative things one project at a time.**
 
-[![Website](https://img.shields.io/badge/Official%20Website-The%20Trans%20Girl%20Workshop-9F74FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://thetransgirlworkshop.github.io)
+[![Website](https://img.shields.io/badge/Official%20Website-The%20Trans%20Girl%20Workshop-9F74FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://thetransgirlworkshop.com/)
 [![itch.io](https://img.shields.io/badge/itch.io-The%20Trans%20Girl%20Workshop-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://the-trans-girl-workshop.itch.io)
 [![Game Jolt](https://img.shields.io/badge/Game%20Jolt-The%20Trans%20Girl%20Workshop-2f7f6f?style=for-the-badge&logo=gamejolt&logoColor=white)](https://gamejolt.com/@TheTransGirlWorkshop)
 
@@ -26,7 +26,7 @@ Projects range from horror games and community tools to game mods and quality-of
 
 ### 👁️ OBSCURA INDEX — VAULT ZERO
 
-A desk-bound psychological horror and anomaly investigation game currently in development.
+A released Windows psychological horror game about investigating anomalies from a night-shift archive desk. [View the game on the Workshop website](https://thetransgirlworkshop.com/projects/obscura-index).
 
 Review photographic and audio evidence, assemble procedural cases, report anomalies, track increasingly disturbing patterns, and survive the growing awareness that something may be watching you back.
 
@@ -56,8 +56,8 @@ Available through **The Trans Girl Workshop**:
 | --- | --- |
 | 💡 [**EDProLight**](https://github.com/TheTransGirlWorkshop/EDProLight) | A project built for the Elite Dangerous community. |
 | 🐾 [**KawaiiNeko BetterDiscord Theme**](https://github.com/TheTransGirlWorkshop/KawaiiNeko-Better-Discord-Theme) | A custom kawaii/neko-inspired BetterDiscord theme. |
-| 🪤 [**TrapDoor**](https://thetransgirlworkshop.github.io/projects/trapdoor.html) | A lightweight Discord anti-bot honeypot and moderation bot. |
-| 🌐 [**The Trans Girl Workshop Website**](https://thetransgirlworkshop.github.io) | Official home for Workshop projects, support and legal pages. |
+| 🪤 [**TrapDoor**](https://thetransgirlworkshop.com/projects/trapdoor) | A lightweight Discord anti-bot honeypot and moderation bot. |
+| 🌐 [**The Trans Girl Workshop Website**](https://thetransgirlworkshop.com/) | Official home for Workshop projects, support and legal pages. |
 
 More projects are always somewhere on the workbench.
 
@@ -94,7 +94,7 @@ More projects are always somewhere on the workbench.
 ## 🌐 Find The Trans Girl Workshop
 
 🌐 **Official Website**  
-https://thetransgirlworkshop.github.io
+https://thetransgirlworkshop.com/
 
 🎮 **itch.io**  
 https://the-trans-girl-workshop.itch.io
